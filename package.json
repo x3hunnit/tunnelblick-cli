@@ -1,0 +1,16 @@
+{
+  "name": "tunnelblick-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "tunnelblick-cli": "./bin/index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.5.0",
+    "commander": "^14.0.0",
+    "figlet": "^1.7.0",
+    "ink": "^6.2.0",
+    "react": "^19.1.1",
+    "run-applescript": "^6.0.0"
+  }
+}
